@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:my_taxi_app_flutter/core/theme.dart';
+import 'package:my_taxi_app_flutter/routers/route_name.dart';
 import 'package:my_taxi_app_flutter/view_model/onboarding_screen_provider.dart';
 import 'package:provider/provider.dart';
 
@@ -45,7 +46,9 @@ class OnboardingScreen extends StatelessWidget {
                 style: ElevatedButton.styleFrom(
                     backgroundColor: mainBlue
                 ),
-                onPressed: (){},
+                onPressed: (){
+                    Navigator.pushNamed(context, RouteName.loginScreen);
+                },
                 child: Text("Get Started",style: Theme.of(context).textTheme.bodyMedium!.copyWith(
                     color: white
                 ),)),
